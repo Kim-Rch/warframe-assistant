@@ -1,0 +1,15 @@
+{
+  "name": "warframe-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local WARFRAME helper: warframe.market prices, relic & drop finder, prime and mastery tracker",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "sync": "node src/sync.js",
+    "sync:full": "node src/sync.js --force"
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WARFRAME — assistant</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>◈</text></svg>"
+    />
+  </head>
+  <body>
+    <div class="progress" id="progress" hidden></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">◈</span>
+        <span class="brand-name">WARFRAME</span>
+        <span class="brand-sub">assistant</span>
+      </div>
+
+      <nav class="tabs" id="tabs">
+        <a href="#/market" data-tab="market">Market</a>
+        <a href="#/relics" data-tab="relics">Relics</a>
+        <a href="#/tracker" data-tab="tracker">Tracker</a>
+        <a href="#/mastery" data-tab="mastery">Mastery</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="status" id="status" title=""></span>
+        <button id="syncBtn" class="ghost" title="Re-download items, drop tables and the mastery list">
+          Update data
+        </button>
+      </div>
+    </header>
+
+    <main class="view" id="view"></main>
+
+    <div class="toast" id="toast" hidden></div>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
